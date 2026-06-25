@@ -6,8 +6,6 @@ A **Streamlit-based data analytics dashboard** that helps analyze customer churn
 
 ## 🚀 Features
 
-* 📂 Upload Telecom Customer Churn dataset (CSV)
-* 🔍 Preview the uploaded dataset
 * 📋 Display dataset information and column names
 * 🧹 Detect and remove missing values
 * 📊 Churn distribution visualization
@@ -16,7 +14,6 @@ A **Streamlit-based data analytics dashboard** that helps analyze customer churn
 * ⏳ Tenure vs churn visualization
 * 🔥 Correlation heatmap for numerical features
 * ⚠️ Identify high-risk customers
-* 🧠 Business insights generated from the analysis
 
 ---
 
@@ -76,15 +73,6 @@ Customers are marked as high risk if they:
 
 ---
 
-## 📈 Business Insights
-
-* Customers with **Month-to-Month contracts** have the highest churn rate.
-* Higher **Monthly Charges** are associated with increased customer churn.
-* Customers with **short tenure** are more likely to leave the service.
-* Long-term contracts significantly improve customer retention.
-
----
-
 ## ▶️ Installation
 
 Clone the repository
@@ -128,15 +116,3 @@ This project uses the **IBM Telecom Customer Churn Dataset**, which contains cus
 * 🌐 Deploy using Streamlit Community Cloud
 * 📈 KPI cards and business metrics
 
----
-
-## 👩‍💻 Author
-
-**Aditi Kandari**
-
-B.Tech Computer Science & Design
-GL Bajaj Institute of Technology and Management
-
----
-
-### ⭐ If you found this project useful, consider giving it a star on GitHub!
